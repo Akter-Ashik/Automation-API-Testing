@@ -228,6 +228,5 @@ Updates an existing booking using authentication.
 ![image](https://github.com/user-attachments/assets/a6672bac-0e61-48f7-b9eb-d5e224b28bcc)
 
 
-## Author
-**Mehedi Hasan Soumik**
+
 
